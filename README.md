@@ -1,11 +1,40 @@
-<div align="center">
+CuraCare – Hospital Patient Management System
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A professional Hospital Patient Management System developed using Java.
 
-  <h1>Built with AI Studio</h2>
+About the Project
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+CuraCare is a desktop-based hospital management application designed to simplify hospital operations and patient information management.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+The system provides an organized interface for managing patient records, doctors, appointments, billing and other hospital activities.
 
-</div>
+Technologies Used
+
+- Java
+- Java Swing
+- JDBC (if applicable)
+- MySQL (if applicable)
+
+Main Modules
+
+- Login and Authentication
+- Dashboard
+- Patient Management
+- Doctor Management
+- Appointment Management
+- Billing Management
+- Patient Records
+
+UI Design
+
+- Dusty Rose and White Theme
+- Modern Desktop Interface
+- User-friendly Navigation
+
+Project Type
+
+Java Desktop Application
+
+Developer
+
+Swarna Gowri
