@@ -1,40 +1,20 @@
-CuraCare – Hospital Patient Management System
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A professional Hospital Patient Management System developed using Java.
+# Run and deploy your AI Studio app
 
-About the Project
+This contains everything you need to run your app locally.
 
-CuraCare is a desktop-based hospital management application designed to simplify hospital operations and patient information management.
+View your app in AI Studio: https://ai.studio/apps/6377c694-236c-433b-8fb7-3459d6d6c0a9
 
-The system provides an organized interface for managing patient records, doctors, appointments, billing and other hospital activities.
+## Run Locally
 
-Technologies Used
+**Prerequisites:**  Node.js
 
-- Java
-- Java Swing
-- JDBC (if applicable)
-- MySQL (if applicable)
 
-Main Modules
-
-- Login and Authentication
-- Dashboard
-- Patient Management
-- Doctor Management
-- Appointment Management
-- Billing Management
-- Patient Records
-
-UI Design
-
-- Dusty Rose and White Theme
-- Modern Desktop Interface
-- User-friendly Navigation
-
-Project Type
-
-Java Desktop Application
-
-Developer
-
-Swarna Gowri
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
